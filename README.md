@@ -1,15 +1,16 @@
-# API de Livros com Flask
+# React + Vite
 
-## Objetivo
-API simples que disponibiliza três livros em formato JSON por meio de uma rota GET.
+This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
-## Instalação
-python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
-pip install -r requirements.txt
+Currently, two official plugins are available:
 
-## Execução
-python app.py
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Rota disponível
-GET http://127.0.0.1:5000/livros
+## React Compiler
+
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+
+## Expanding the Oxlint configuration
+
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
